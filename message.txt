@@ -1,0 +1,4 @@
+Hello from Ansible!
+This file was created using an Ansible playbook.
+It was great experience doing this project.
+Enjoyed doing it and learning new things.

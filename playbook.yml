@@ -1,0 +1,20 @@
+---
+- name: Simple Welcome Message Project
+  hosts: localhost
+  connection: local
+
+  tasks:
+    - name: Create a directory to store the welcome message
+      file:
+        path: /tmp/ansible_welcome
+        state: directory
+
+    - name: Copy a message file to the directory
+      copy:
+        src: files/message.txt
+        dest: /tmp/ansible_welcome/message.txt
+
+    - name: Print a message
+      debug:
+        msg: "File successfully deployed!"
+
